@@ -1,0 +1,54 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environment
+.venv/
+venv/
+ENV/
+env/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Model files (uncomment to exclude large models)
+# *.pt
+# *.pth
+# *.onnx
+# *.torchscript
+
+# Keep specific model files
+!best.pt
+!models/best.pt
+!exported_models/best.pt
+
+# Dataset
+dataset/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+temp/
+tmp/
+
+# Logs
+*.log
+runs/
+
+# Test files
+test_*.py
+*_test.py
